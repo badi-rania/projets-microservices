@@ -43,7 +43,7 @@
       "publicClient": false,
       "protocol": "openid-connect",
       "clientAuthenticatorType": "client-secret",
-      "secret": "ebank-agent-secret",
+      "secret": "qGbAczHglHQSQNyIrtI02P9A24mqXqAO",
       "standardFlowEnabled": false,
       "directAccessGrantsEnabled": false,
       "serviceAccountsEnabled": true

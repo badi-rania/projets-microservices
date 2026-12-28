@@ -283,7 +283,7 @@ Les tests `CustomerMcpServerTests`, `EBankMcpServerTests` et `CreditMcpServerTes
 
 ### Chatbots Telegram et Discord
 
-- **Telegram** (`@ebank_ilyass_bot`) : intégré à AI-Agent-Service (long polling). `/start` affiche l'accueil ; chaque chat Telegram a sa propre mémoire.
+- **Telegram** (`@EbankBotBot`) : intégré à AI-Agent-Service (long polling). `/start` affiche l'accueil ; chaque chat Telegram a sa propre mémoire.
 - **Discord** : service séparé `Discord-Bot-Service`. Le bot répond aux messages privés et quand on le mentionne dans un salon ; il appelle l'agent par la Gateway.
 
 ## Partie 3 : E-Bank — Suite
